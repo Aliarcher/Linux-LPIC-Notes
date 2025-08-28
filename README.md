@@ -14,39 +14,36 @@
 ---
 
 ## 📂 ساختار ریپو
-LPIC-Linux-Learning/
-│── README.md → معرفی پروژه
-│── LPIC-1/
-│ ├── 101-System-Architecture.md
-│ ├── 102-Linux-Installation-and-Package-Management.md
-│ ├── 103-GNU-and-UNIX-Commands.md
-│ ├── 104-Devices-Filesystems-FHS.md
-│ └── Practice/
-│ ├── Quiz-101.md
-│ ├── Hands-on-Commands.md
-│ └── VM-Scenarios.md
-│
-│── LPIC-2/
-│ ├── 201-Capacity-Planning.md
-│ ├── 202-Kernel.md
-│ ├── 203-System-Startup.md
-│ ├── 204-Filesystem-and-Devices.md
-│ ├── 205-Advanced-Storage.md
-│ ├── 206-Network-Configuration.md
-│ ├── 207-System-Maintenance.md
-│ └── Practice/
-│
-│── LPIC-3/
-│ ├── 300-Mixed-Environment.md
-│ ├── 303-Security.md
-│ ├── 304-Virtualization-and-HA.md
-│ └── Practice/
-│
-└── Resources/
-├── Cheatsheets.md
-├── Useful-Links.md
-├── Practice-VM-Setup.md
-└── Exam-Preparation-Tips.md
+- LPIC-Linux-Learning/
+  - README.md → معرفی پروژه
+  - LPIC-1/
+    - 101-System-Architecture.md
+    - 102-Linux-Installation-and-Package-Management.md
+    - 103-GNU-and-UNIX-Commands.md
+    - 104-Devices-Filesystems-FHS.md
+    - Practice/
+      - Quiz-101.md
+      - Hands-on-Commands.md
+      - VM-Scenarios.md
+  - LPIC-2/
+    - 201-Capacity-Planning.md
+    - 202-Kernel.md
+    - 203-System-Startup.md
+    - 204-Filesystem-and-Devices.md
+    - 205-Advanced-Storage.md
+    - 206-Network-Configuration.md
+    - 207-System-Maintenance.md
+    - Practice/
+  - LPIC-3/
+    - 300-Mixed-Environment.md
+    - 303-Security.md
+    - 304-Virtualization-and-HA.md
+    - Practice/
+  - Resources/
+    - Cheatsheets.md
+    - Useful-Links.md
+    - Practice-VM-Setup.md
+    - Exam-Preparation-Tips.md
 
 ---
 
