@@ -1,4 +1,5 @@
 📖 103 - GNU and UNIX Commands
+
 🎯 اهداف
 
 تسلط بر دستورات روزمره
@@ -30,4 +31,5 @@ vi file.txt
 ❓ تست
 
 خروجی دستور tar -czvf backup.tar.gz /etc چیست؟
+
 ✅ یک آرشیو فشرده از /etc
